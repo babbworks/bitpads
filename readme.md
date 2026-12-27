@@ -276,3 +276,7 @@ BitPads wraps that universal core — giving any transmission context, identity,
 ---
 
 *BitPads is under active development. Specifications are versioned. All wire format changes are logged in the Protocol Change Log (Appendix D of the Enhancement Sub-Protocol).*
+
+## Project history
+
+The [initial Bitpads description](history/initial-8051138.md) is preserved from the earlier, separate root commit `805113845971434a8c5783360882d953ea2ae4f9`, with trailing whitespace normalized. It is a historical design record and may differ from the current protocol documents. Its exact original and Git history are retained on the `preserve/legacy-root-8051138` branch.
